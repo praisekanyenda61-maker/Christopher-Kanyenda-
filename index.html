@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Christopher Kanyenda — healthcare, laboratory science and farming.">
+<title>Christopher Kanyenda | Doctor • The Lab Farmer</title>
+<style>
+:root{--green:#b8ef67;--dark:#08110d;--panel:#111e16;--text:#f5f7f2;--muted:#b4c0b6;--line:#ffffff20}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--dark);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#08110ded;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:900;letter-spacing:1px}.logo span{color:var(--green)}
+.navlinks{display:flex;gap:22px;font-size:.9rem;color:#d8e0d8}
+.navlinks a:hover{color:var(--green)}
+.menu{display:none;background:transparent;color:white;border:1px solid #ffffff55;padding:8px 12px;border-radius:7px}
+.hero{min-height:620px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 50%,#315b3477,transparent 42%),linear-gradient(110deg,#08110d,#14271a 65%,#0b160f)}
+.hero:after{content:"CK";position:absolute;right:8%;top:12%;font-size:clamp(12rem,30vw,25rem);font-weight:900;line-height:1;color:#b8ef670d;pointer-events:none}
+.hero-content{position:relative;z-index:1;padding:95px 0;max-width:790px}
+.eyebrow{color:var(--green);font-size:.78rem;letter-spacing:3px;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(3.1rem,8vw,6.8rem);line-height:.98;letter-spacing:-4px;margin:18px 0}
+h1 span{color:var(--green)}
+.hero p{font-size:1.12rem;color:#d0dbd1;max-width:620px;margin-bottom:26px}
+.btn{display:inline-block;padding:13px 21px;background:var(--green);color:#10200f;font-weight:900;border-radius:5px;margin:4px 8px 4px 0}
+.btn.outline{background:transparent;color:white;border:1px solid #ffffff70}
+section{padding:82px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+h2{font-size:clamp(2rem,5vw,3.3rem);line-height:1.08}
+.intro{color:var(--muted);max-width:540px}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:center}
+.portrait{min-height:400px;border:1px dashed #b8ef6780;border-radius:14px;background:linear-gradient(145deg,#29462c,#101d14);display:grid;place-items:center;text-align:center;padding:28px;color:var(--green)}
+.portrait strong{font-size:1.5rem}.portrait small{display:block;color:#d1dfd0;margin-top:8px}
+.copy p{color:var(--muted);margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card-art{height:170px;display:grid;place-items:center;background:linear-gradient(135deg,#24472a,#0c1710);font-size:3rem;color:var(--green)}
+.card-body{padding:20px}.tag{font-size:.72rem;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:800}
+h3{font-size:1.2rem;margin:8px 0}.card p{color:var(--muted);font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:25px}
+.panel p{color:var(--muted);margin-top:10px}
+.highlight{background:var(--green);color:#10200f;border-radius:14px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.highlight h2{max-width:700px}.highlight .btn{background:#10200f;color:white;white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:10px}
+.upload{border:1px dashed #ffffff55;padding:18px;border-radius:9px;margin-top:18px;color:var(--muted)}
+.contact{background:#0e1b12}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+form{background:var(--panel);padding:24px;border:1px solid var(--line);border-radius:12px}
+label{display:block;font-size:.9rem;margin-top:8px}
+input,textarea{width:100%;padding:12px;margin:7px 0 12px;border:1px solid #ffffff35;background:#09130d;color:white;border-radius:6px;font:inherit}
+textarea{min-height:115px}
+footer{padding:28px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:.85rem;color:#d1ddcf;border-left:3px solid var(--green);padding-left:13px;margin-top:18px}
+@media(max-width:760px){.menu{display:block}.navlinks{display:none;position:absolute;top:74px;left:0;right:0;background:#08110d;padding:20px 4%;flex-direction:column}.navlinks.show{display:flex}.hero{min-height:550px}.hero:after{right:-50px;top:25%}.about,.grid,.split,.contact-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.intro{margin-top:12px}.portrait{min-height:270px}.highlight{display:block;padding:30px}.highlight .btn{margin-top:18px}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">CHRISTOPHER <span>KANYENDA</span></a>
+<button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+<div class="navlinks" id="nav">
+<a href="#home">Home</a><a href="#about">About</a><a href="#healthcare">Healthcare</a><a href="#lab">The Lab Farmer</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+</div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content">
+<div class="eyebrow">Personal profile • Healthcare • Agriculture</div>
+<h1>CHRISTOPHER<br><span>KANYENDA.</span></h1>
+<p>A personal platform sharing the journey, interests and work of Christopher Kanyenda — bringing together healthcare, laboratory knowledge and a passion for farming through The Lab Farmer.</p>
+<a class="btn" href="#about">DISCOVER MY STORY</a><a class="btn outline" href="#lab">THE LAB FARMER</a>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div class="portrait"><div><strong>ADD CHRISTOPHER'S PHOTO</strong><small>Replace this area with a clear portrait photograph.</small></div></div>
+<div class="copy"><div class="eyebrow">The person behind the work</div><h2>ABOUT CHRISTOPHER</h2>
+<p>Welcome to my official personal page. I am Christopher Kanyenda, and this website is a place to introduce my background, professional journey, interests and projects.</p>
+<p>My interests bring together healthcare, laboratory practice, learning and agriculture. Through this platform, I share educational information, experiences and activities connected to these fields.</p>
+<p><strong>Personal biography:</strong> Add your actual qualifications, professional experience, location, training and achievements here. This template does not assume or claim any medical registration or qualification.</p>
+</div></div></section>
+
+<section id="healthcare" style="background:#0e1b12"><div class="wrap">
+<div class="section-head"><h2>HEALTHCARE & PROFESSIONAL LIFE</h2><p class="intro">A section to introduce your healthcare work, medical interests and professional values.</p></div>
+<div class="grid">
+<article class="card"><div class="card-art">✚</div><div class="card-body"><div class="tag">Healthcare</div><h3>Care and wellbeing</h3><p>Describe your healthcare role, area of practice and commitment to safe, respectful and responsible care.</p></div></article>
+<article class="card"><div class="card-art">⚕</div><div class="card-body"><div class="tag">Professional learning</div><h3>Knowledge and development</h3><p>Share relevant education, training, professional development and learning activities.</p></div></article>
+<article class="card"><div class="card-art">⌕</div><div class="card-body"><div class="tag">Laboratory</div><h3>Laboratory awareness</h3><p>Share general educational content about laboratory science, biosafety, quality and responsible practice.</p></div></article>
+</div>
+<p class="note">If Christopher is a qualified medical doctor, add the exact qualification and current registration details only after verifying them. Do not use the title “Doctor” in a way that could mislead visitors.</p>
+</div></section>
+
+<section id="lab"><div class="wrap">
+<div class="section-head"><h2>THE LAB FARMER</h2><p class="intro">Growing knowledge from the laboratory to the farm — practical agriculture, education and innovation.</p></div>
+<div class="split">
+<div class="panel"><div class="eyebrow">Farming activities</div><h3>From planting to harvest</h3><p>Document land preparation, planting, irrigation, weeding, pest monitoring, harvesting, post-harvest handling and farm records. Add the crops and farming methods you actually work with.</p></div>
+<div class="panel"><div class="eyebrow">Agricultural education</div><h3>Farm inputs and safe use</h3><p>Explain fertilisers, soil health and crop protection products in an educational way. Encourage correct product identification, label reading, safe storage and local agricultural extension advice.</p></div>
+</div>
+<div class="note">Chemical safety: never guess mixing rates or combine products without label directions and qualified guidance. Keep agricultural chemicals in labelled original containers, away from children, food and water. Follow local regulations and the product label.</div>
+</div></section>
+
+<section style="background:#0e1b12"><div class="wrap">
+<div class="section-head"><h2>VIDEOS & STORIES</h2><p class="intro">Add video features about Christopher's story, healthcare learning and The Lab Farmer's activities.</p></div>
+<div class="grid">
+<div class="card"><div class="card-art">▶</div><div class="card-body"><div class="tag">Introduction</div><h3>Meet Christopher Kanyenda</h3><p>Add an introduction video about yourself and your work.</p></div></div>
+<div class="card"><div class="card-art">▶</div><div class="card-body"><div class="tag">The Lab Farmer</div><h3>On the farm</h3><p>Add videos showing real farming activities and crop progress.</p></div></div>
+<div class="card"><div class="card-art">▶</div><div class="card-body"><div class="tag">Learning</div><h3>Knowledge in action</h3><p>Add educational videos about laboratory awareness or agriculture.</p></div></div>
+</div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="section-head"><h2>PHOTO GALLERY</h2><p class="intro">Show portraits, professional activities, laboratory learning and farm projects.</p></div>
+<div class="gallery" id="galleryGrid">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="Agricultural field">
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80" alt="Fresh agricultural produce">
+<img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=800&q=80" alt="Farm worker in crop field">
+</div>
+<div class="upload"><strong>Add photos to preview</strong><p>Choose pictures from your device. To show them permanently to every website visitor, upload them to your website hosting and add their image paths to the code.</p><input type="file" id="photos" accept="image/*" multiple></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div class="section-head"><h2>GET IN TOUCH</h2><p class="intro">For professional enquiries, farming discussions, educational collaboration and other messages.</p></div>
+<div class="contact-grid"><div><h3>Let's connect.</h3><p class="intro">Add your verified email, phone number, location and social media links here.</p><p style="margin-top:18px">Facebook: Add profile link</p><p>WhatsApp: Add contact link</p><p>Email: Add email address</p></div>
+<form id="contactForm"><label>Your name</label><input required placeholder="Your name"><label>Email</label><input type="email" required placeholder="Your email"><label>Message</label><textarea required placeholder="Write your message"></textarea><button class="btn" type="submit">SEND MESSAGE</button><p id="formMsg" class="note">Demo form — connect a form service to receive messages.</p></form></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Christopher Kanyenda</span><span>Healthcare • Laboratory • The Lab Farmer</span></div></footer>
+<script>
+const nav=document.getElementById('nav');
+document.getElementById('menu').addEventListener('click',()=>nav.classList.toggle('show'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('show')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('photos').addEventListener('change',function(){
+ const grid=document.getElementById('galleryGrid');
+ [...this.files].forEach(file=>{if(file.type.startsWith('image/')){const img=document.createElement('img');img.src=URL.createObjectURL(file);img.alt='Uploaded gallery photo';grid.appendChild(img);}});
+});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formMsg').textContent='Thanks. This sample form is not connected yet; connect a form service to receive messages.';});
+</script>
+</body>
+</html>
